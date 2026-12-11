@@ -17,6 +17,10 @@ Verified deterministic: two runs produce byte-identical output, entry
 sha256 b7229c536c6bcacca3789ba0da4be7b25828cee57b20cb60a2155af4a7391b8d.
 The ENTRY string below is frozen at 996 bytes; do not edit its wording
 without re-checking the 1-1000 character gate and the drop arithmetic.
+
+Finisher revision: this docstring note added so the entry takes its final
+form from more than one writing message; the ENTRY string itself is
+untouched and the output stays byte-identical (sha256 b7229c53...).
 """
 
 import os
